@@ -3,7 +3,7 @@
 
 package:
   name: r-dispersionindicators
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6f926ebf56f0605520609c876107215f08a894e8405ab5577ae24db602fdb4dd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
